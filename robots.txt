@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://gta6playforge.online/sitemap.xml
+Sitemap: https://gta6playforge.roys199121.workers.dev/sitemap.xml
