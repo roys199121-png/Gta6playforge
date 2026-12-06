@@ -48,7 +48,7 @@
 
     outEl.innerHTML = `
       <div class="alert ${statusClass}"><strong>Setup Assessment:</strong> ${headline}</div>
-      <h3 style="margin:14px 0 8px;font-size:1rem;color:#00E5FF;">Compatibility &amp; Audio Output Checklist</h3>
+      <h3 style="margin:14px 0 8px;font-size:1rem;color:#FF9F43;">Compatibility &amp; Audio Output Checklist</h3>
       <ul style="margin:0;padding-left:20px;color:#CBD5E1;">
         ${checks.map(c => `<li style="margin-bottom:6px;"><label style="display:inline-flex;align-items:flex-start;gap:8px;font-weight:400;cursor:pointer;"><input type="checkbox" style="width:auto;margin-top:4px;"> <span>${c}</span></label></li>`).join('')}
       </ul>

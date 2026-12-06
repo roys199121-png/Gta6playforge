@@ -18,7 +18,7 @@
     const h = canvas.height;
     ctx.clearRect(0, 0, w, h);
 
-    ctx.fillStyle = '#090B12';
+    ctx.fillStyle = '#080A0F';
     ctx.fillRect(0, 0, w, h);
 
     const maxScale = Math.max(maxFt * 1.35, curFt * 1.15, 12);
@@ -30,14 +30,14 @@
     // Optimal zone
     const xMin = padX + (minFt / maxScale) * usableW;
     const xMax = padX + (maxFt / maxScale) * usableW;
-    ctx.fillStyle = 'rgba(0, 229, 255, 0.14)';
+    ctx.fillStyle = 'rgba(34, 197, 94, 0.16)';
     ctx.fillRect(xMin, 24, Math.max(8, xMax - xMin), h - 56);
-    ctx.strokeStyle = '#00E5FF';
+    ctx.strokeStyle = '#22C55E';
     ctx.strokeRect(xMin, 24, Math.max(8, xMax - xMin), h - 56);
 
     // TV Screen line
     const tvHalf = Math.min(48, Math.max(18, sizeIn * 0.6));
-    ctx.strokeStyle = '#A855F7';
+    ctx.strokeStyle = '#FF7A18';
     ctx.lineWidth = 5;
     ctx.beginPath();
     ctx.moveTo(tvX, midY - tvHalf);
@@ -58,7 +58,7 @@
 
     // Current seat marker
     const xCur = Math.min(w - 18, padX + (curFt / maxScale) * usableW);
-    ctx.fillStyle = '#FF4D9D';
+    ctx.fillStyle = '#FF3B5C';
     ctx.beginPath();
     ctx.arc(xCur, midY, 8, 0, Math.PI * 2);
     ctx.fill();
@@ -67,9 +67,9 @@
     ctx.fillStyle = '#F8FAFC';
     ctx.font = '12px system-ui, sans-serif';
     ctx.fillText(`TV (${sizeIn}")`, tvX - 8, midY + tvHalf + 18);
-    ctx.fillStyle = '#00E5FF';
+    ctx.fillStyle = '#22C55E';
     ctx.fillText('Optimal Zone', xMin + 4, 18);
-    ctx.fillStyle = '#FF4D9D';
+    ctx.fillStyle = '#FF3B5C';
     ctx.fillText('Your Seat', Math.max(padX + 20, xCur - 26), midY - 14);
   }
 

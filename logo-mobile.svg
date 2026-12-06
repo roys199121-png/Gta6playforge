@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 185 40" width="185" height="40" role="img" aria-label="GTA6PlayForge Mobile Logo">
   <defs>
     <linearGradient id="pf-m-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#00E5FF"/>
-      <stop offset="55%" stop-color="#A855F7"/>
-      <stop offset="100%" stop-color="#FF4D9D"/>
+      <stop offset="0%" stop-color="#FF7A18"/>
+      <stop offset="50%" stop-color="#FF3B5C"/>
+      <stop offset="100%" stop-color="#22C55E"/>
     </linearGradient>
   </defs>
-  <polygon points="20,2 35,10.5 35,29.5 20,38 5,29.5 5,10.5" fill="#111522" stroke="url(#pf-m-grad)" stroke-width="2"/>
-  <path d="M12 19.5c0-2 1.6-3.6 3.6-3.6h8.8c2 0 3.6 1.6 3.6 3.6l1 4.2c.3 1.4-.7 2.7-2.1 2.7-.9 0-1.7-.5-2.1-1.3l-.9-1.6h-7.8l-.9 1.6c-.4.8-1.2 1.3-2.1 1.3-1.4 0-2.4-1.3-2.1-2.7l1-4.2z" fill="#090B12" stroke="#00E5FF" stroke-width="1.2"/>
+  <polygon points="20,2 35,10.5 35,29.5 20,38 5,29.5 5,10.5" fill="#111622" stroke="url(#pf-m-grad)" stroke-width="2"/>
+  <path d="M12 19.5c0-2 1.6-3.6 3.6-3.6h8.8c2 0 3.6 1.6 3.6 3.6l1 4.2c.3 1.4-.7 2.7-2.1 2.7-.9 0-1.7-.5-2.1-1.3l-.9-1.6h-7.8l-.9 1.6c-.4.8-1.2 1.3-2.1 1.3-1.4 0-2.4-1.3-2.1-2.7l1-4.2z" fill="#080A0F" stroke="#FF7A18" stroke-width="1.2"/>
   <polygon points="21.5,9.5 17.5,18.5 20.5,18.5 18.8,26 23.5,16.5 20.5,16.5" fill="url(#pf-m-grad)"/>
   <text x="44" y="25" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="800" letter-spacing="-0.02em" fill="#F8FAFC">
-    GTA6<tspan fill="url(#pf-m-grad)">PlayForge</tspan>
+    GTA6<tspan fill="#FF7A18">Play</tspan><tspan fill="#22C55E">Forge</tspan>
   </text>
 </svg>

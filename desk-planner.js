@@ -31,7 +31,7 @@
     const cw = canvas.width;
     const ch = canvas.height;
     ctx.clearRect(0, 0, cw, ch);
-    ctx.fillStyle = '#090B12';
+    ctx.fillStyle = '#080A0F';
     ctx.fillRect(0, 0, cw, ch);
 
     const pad = 28;
@@ -42,16 +42,16 @@
     // Desk surface
     ctx.fillStyle = '#151A2B';
     ctx.fillRect(rx, ry, dw * scale, dd * scale);
-    ctx.strokeStyle = '#00E5FF';
+    ctx.strokeStyle = '#FF7A18';
     ctx.lineWidth = 2;
     ctx.strokeRect(rx, ry, dw * scale, dd * scale);
     ctx.lineWidth = 1;
 
     // Place items sensibly top-down
     const rects = [
-      { name: 'Monitor', w: items.monW, d: items.monD, x: rx + (dw * scale - items.monW * scale) / 2, y: ry + 6, color: 'rgba(0, 229, 255, 0.25)', stroke: '#00E5FF' },
-      { name: 'KB + Mouse', w: items.kbW, d: items.kbD, x: rx + (dw * scale - items.kbW * scale) / 2, y: ry + dd * scale - items.kbD * scale - 6, color: 'rgba(168, 85, 247, 0.28)', stroke: '#A855F7' },
-      { name: 'Console/PC', w: items.conW, d: items.conD, x: rx + dw * scale - items.conW * scale - 6, y: ry + 6, color: 'rgba(255, 77, 157, 0.25)', stroke: '#FF4D9D' },
+      { name: 'Monitor', w: items.monW, d: items.monD, x: rx + (dw * scale - items.monW * scale) / 2, y: ry + 6, color: 'rgba(255, 122, 24, 0.25)', stroke: '#FF7A18' },
+      { name: 'KB + Mouse', w: items.kbW, d: items.kbD, x: rx + (dw * scale - items.kbW * scale) / 2, y: ry + dd * scale - items.kbD * scale - 6, color: 'rgba(34, 197, 94, 0.24)', stroke: '#22C55E' },
+      { name: 'Console/PC', w: items.conW, d: items.conD, x: rx + dw * scale - items.conW * scale - 6, y: ry + 6, color: 'rgba(255, 59, 92, 0.25)', stroke: '#FF3B5C' },
       { name: 'Speakers', w: items.spkW, d: items.spkD, x: rx + 6, y: ry + 6, color: 'rgba(34, 197, 94, 0.22)', stroke: '#22C55E' },
       { name: 'Accessory', w: items.accW, d: items.accD, x: rx + 6, y: ry + dd * scale - items.accD * scale - 6, color: 'rgba(245, 158, 11, 0.22)', stroke: '#F59E0B' }
     ];

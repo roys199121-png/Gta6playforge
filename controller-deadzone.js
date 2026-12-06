@@ -26,7 +26,7 @@
     const r = Math.min(w, h) * 0.4;
 
     ctx.clearRect(0, 0, w, h);
-    ctx.fillStyle = '#090B12';
+    ctx.fillStyle = '#080A0F';
     ctx.fillRect(0, 0, w, h);
 
     // Outer boundary
@@ -47,8 +47,8 @@
     ctx.stroke();
 
     // Deadzone circle
-    ctx.fillStyle = 'rgba(168, 85, 247, 0.18)';
-    ctx.strokeStyle = '#A855F7';
+    ctx.fillStyle = 'rgba(255, 122, 24, 0.18)';
+    ctx.strokeStyle = '#FF7A18';
     ctx.beginPath();
     ctx.arc(cx, cy, r * dz, 0, Math.PI * 2);
     ctx.fill();
@@ -57,7 +57,7 @@
     // Stick position dot
     const mag = Math.hypot(x, y);
     const active = mag > dz;
-    ctx.fillStyle = active ? '#00E5FF' : '#FF4D9D';
+    ctx.fillStyle = active ? '#22C55E' : '#FF3B5C';
     ctx.beginPath();
     ctx.arc(cx + x * r, cy + y * r, 7, 0, Math.PI * 2);
     ctx.fill();
