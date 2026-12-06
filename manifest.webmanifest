@@ -1,14 +1,14 @@
 {
   "name": "GTA6PlayForge",
   "short_name": "GTA6PlayForge",
-  "description": "Your Ultimate Gaming Utility Playground — 15 free browser-based gaming calculators, checkers, and planners.",
+  "description": "Your Ultimate Gaming Utility Playground \u2014 15 free browser-based gaming calculators, checkers, and planners.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#090B12",
-  "theme_color": "#090B12",
+  "background_color": "#080A0F",
+  "theme_color": "#080A0F",
   "icons": [
     {
-      "src": "/assets/img/favicon.svg",
+      "src": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%23080A0F%22/%3E%3Cpolygon%20points%3D%2232%2C6%2054%2C19%2054%2C45%2032%2C58%2010%2C45%2010%2C19%22%20fill%3D%22%23111622%22%20stroke%3D%22%23FF7A18%22%20stroke-width%3D%223.2%22/%3E%3Cpolygon%20points%3D%2234%2C15%2027.5%2C30%2032.5%2C30%2030%2C42%2038%2C26.5%2033%2C26.5%22%20fill%3D%22%2322C55E%22/%3E%3C/svg%3E",
       "sizes": "any",
       "type": "image/svg+xml"
     }

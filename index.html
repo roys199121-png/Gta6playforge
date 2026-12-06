@@ -3,27 +3,28 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About GTA6PlayForge — Independent Gaming Utility Platform</title>
-  <meta name="description" content="Learn about GTA6PlayForge, our 15 browser-based gaming calculators and hardware checkers, and our commitment to transparent tools.">
+  <title>GTA6PlayForge — Free Gaming Calculators, Storage Planners &amp; Controller Tester</title>
+  <meta name="description" content="Free gaming electricity cost calculator, GTA 6 storage space planner, 4K recording file size calculator, controller deadzone tester, and 15 browser-based gaming tools.">
   <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://gta6playforge.online/about/">
-  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
-  <link rel="manifest" href="../manifest.webmanifest">
+  <link rel="canonical" href="https://gta6playforge.online/">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%23080A0F%22/%3E%3Cpolygon%20points%3D%2232%2C6%2054%2C19%2054%2C45%2032%2C58%2010%2C45%2010%2C19%22%20fill%3D%22%23111622%22%20stroke%3D%22%23FF7A18%22%20stroke-width%3D%223.2%22/%3E%3Cpolygon%20points%3D%2234%2C15%2027.5%2C30%2032.5%2C30%2030%2C42%2038%2C26.5%2033%2C26.5%22%20fill%3D%22%2322C55E%22/%3E%3C/svg%3E">
+  <link rel="manifest" href="manifest.webmanifest">
   <meta name="theme-color" content="#080A0F">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="GTA6PlayForge">
-  <meta property="og:title" content="About GTA6PlayForge — Independent Gaming Utility Platform">
-  <meta property="og:description" content="Learn about GTA6PlayForge, our 15 browser-based gaming calculators and hardware checkers, and our commitment to transparent tools.">
-  <meta property="og:url" content="https://gta6playforge.online/about/">
-  <meta property="og:image" content="https://gta6playforge.online/assets/img/og-default.svg">
+  <meta property="og:title" content="GTA6PlayForge — Free Gaming Calculators, Storage Planners &amp; Controller Tester">
+  <meta property="og:description" content="Free gaming electricity cost calculator, GTA 6 storage space planner, 4K recording file size calculator, controller deadzone tester, and 15 browser-based gaming tools.">
+  <meta property="og:url" content="https://gta6playforge.online/">
+  <meta property="og:image" content="https://gta6playforge.online/hero-gaming.jpg">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="About GTA6PlayForge — Independent Gaming Utility Platform">
-  <meta name="twitter:description" content="Learn about GTA6PlayForge, our 15 browser-based gaming calculators and hardware checkers, and our commitment to transparent tools.">
-  <meta name="twitter:image" content="https://gta6playforge.online/assets/img/og-default.svg">
+  <meta name="twitter:title" content="GTA6PlayForge — Free Gaming Calculators, Storage Planners &amp; Controller Tester">
+  <meta name="twitter:description" content="Free gaming electricity cost calculator, GTA 6 storage space planner, 4K recording file size calculator, controller deadzone tester, and 15 browser-based gaming tools.">
+  <meta name="twitter:image" content="https://gta6playforge.online/hero-gaming.jpg">
 
-  <style>/* GTA6PlayForge.online — Modern Dark Gaming Theme (Orange, White, Red & Green Mix) */
+  <style>
+/* GTA6PlayForge.online — Modern Dark Gaming Theme (Orange, White, Red & Green Mix) */
 :root {
   --bg: #080A0F;
   --bg-2: #10141E;
@@ -486,24 +487,85 @@ details.faq-item p { margin: 10px 0 0; color: var(--text-soft); font-size: 0.94r
   .tool-workspace { padding: 16px; }
   .article-card { padding: 20px; }
 }
-</style>
-  <link rel="stylesheet" href="../assets/css/main.css">
+
+.hero-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 32px; align-items: center; }
+.hero-visual {
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid rgba(255, 122, 24, 0.4);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.55), 0 0 32px rgba(255, 59, 92, 0.14);
+  background: var(--bg-card);
+}
+.hero-visual img { width: 100%; height: auto; display: block; object-fit: cover; }
+.hero-stats { display: flex; flex-wrap: wrap; gap: 18px; margin-top: 22px; font-size: 0.88rem; color: var(--muted); }
+.hero-stats span strong { color: var(--green); }
+.steps-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-top: 18px; }
+.step-card { background: var(--bg-card); border: 1px solid var(--border); border-left: 3px solid var(--orange); border-radius: var(--radius-sm); padding: 18px; }
+.step-num { display: inline-block; font-size: 0.78rem; font-weight: 700; color: var(--green); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 6px; }
+.step-card h3 { margin: 0 0 6px; font-size: 1.02rem; color: var(--text); }
+.step-card p { margin: 0; font-size: 0.9rem; color: var(--muted); }
+.cat-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+.cat-tile { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 16px; display: flex; flex-direction: column; gap: 6px; text-decoration: none; color: var(--text); transition: border-color 0.18s ease, transform 0.15s ease; }
+.cat-tile:hover { border-color: var(--orange); transform: translateY(-2px); text-decoration: none; }
+.cat-tile strong { color: var(--orange-light); font-size: 1rem; }
+.cat-tile span { color: var(--muted); font-size: 0.86rem; }
+@media (max-width: 900px) { .hero-grid { grid-template-columns: 1fr; } }
+
+  </style>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
+  "@type": "WebSite",
+  "name": "GTA6PlayForge",
+  "url": "https://gta6playforge.online/",
+  "description": "Free gaming electricity cost calculator, game update storage calculator, 4K recording file size calculator, controller deadzone tester, and 15 browser-based gaming utilities."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "GTA6PlayForge",
+  "url": "https://gta6playforge.online/",
+  "logo": "https://gta6playforge.online/og-default.svg"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
     {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Home",
-      "item": "https://gta6playforge.online/"
+      "@type": "Question",
+      "name": "How do I use the GTA 6 storage space planner and update calculator?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Open the Game Update Storage Calculator, enter your available SSD space in GB, add your expected patch size and safety buffer, and view your remaining headroom instantly."
+      }
     },
     {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "About GTA6PlayForge",
-      "item": "https://gta6playforge.online/about/"
+      "@type": "Question",
+      "name": "How accurate is the gaming PC electricity cost calculator?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It uses exact kilowatt-hour math ((Watts \u00f7 1,000) \u00d7 Daily Hours \u00d7 Rate) in USD, GBP, EUR, or INR. For highest accuracy, include your monitor or TV wattage."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does the gamepad stick drift tester work with PS5 and Xbox controllers?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Connect your DualSense, Xbox, or PC controller via USB or Bluetooth, click Start Testing, and move both sticks to inspect deadzone thresholds and resting drift."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are all 15 gaming tools free for US, UK, Canada, and Australia users?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Every calculator and checker runs 100% free in your browser with USD, GBP, EUR, and INR support and zero account sign-up."
+      }
     }
   ]
 }
@@ -515,18 +577,28 @@ details.faq-item p { margin: 10px 0 0; color: var(--text-soft); font-size: 0.94r
 
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand-link" href="/" aria-label="GTA6PlayForge Home">
-        <img class="logo-desktop" src="../assets/img/logo.svg" alt="GTA6PlayForge Logo" width="220" height="38">
-        <img class="logo-mobile" src="../assets/img/logo-mobile.svg" alt="GTA6PlayForge Mobile Logo" width="160" height="34">
+      <a class="brand-link" href="index.html" aria-label="GTA6PlayForge Home">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 48" width="220" height="38" role="img" aria-label="GTA6PlayForge Logo">
+  <defs>
+    <linearGradient id="pf-g-hdr" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF7A18"/><stop offset="50%" stop-color="#FF3B5C"/><stop offset="100%" stop-color="#22C55E"/>
+    </linearGradient>
+  </defs>
+  <polygon points="24,3 42,13 42,35 24,45 6,35 6,13" fill="#111622" stroke="url(#pf-g-hdr)" stroke-width="2.2"/>
+  <path d="M14.5 23.5c0-2.5 2-4.5 4.5-4.5h10c2.5 0 4.5 2 4.5 4.5l1.2 5.2c.4 1.7-.9 3.3-2.6 3.3-1.1 0-2.1-.6-2.6-1.6l-1.1-2h-8.8l-1.1 2c-.5 1-1.5 1.6-2.6 1.6-1.7 0-3-1.6-2.6-3.3l1.2-5.2z" fill="#080A0F" stroke="#FF7A18" stroke-width="1.4"/>
+  <circle cx="17.5" cy="23.5" r="1.3" fill="#22C55E"/><circle cx="30.5" cy="22.5" r="1.1" fill="#FF3B5C"/><circle cx="32.5" cy="24.5" r="1.1" fill="#22C55E"/>
+  <polygon points="25.5,11 21,22 24.5,22 22.5,31 28,19.5 24.5,19.5" fill="url(#pf-g-hdr)"/>
+  <text x="54" y="30" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="20" font-weight="800" letter-spacing="-0.02em" fill="#F8FAFC">GTA6<tspan fill="#FF7A18">Play</tspan><tspan fill="#22C55E">Forge</tspan></text>
+</svg>
       </a>
 
       <nav class="main-nav" aria-label="Primary Navigation">
-        <a href="/" class="">Home</a>
-<a href="/all-tools/" class="">All Tools</a>
-<a href="/pc-hardware/" class="">PC & Hardware</a>
-<a href="/storage-tools/" class="">Storage Tools</a>
-<a href="/gaming-setup/" class="">Gaming Setup</a>
-<a href="/about/" class="active">About</a>
+        <a href="index.html" class="active">Home</a>
+<a href="all-tools.html" class="">All Tools</a>
+<a href="pc-hardware.html" class="">PC & Hardware</a>
+<a href="storage-tools.html" class="">Storage Tools</a>
+<a href="gaming-setup.html" class="">Gaming Setup</a>
+<a href="about.html" class="">About</a>
       </nav>
 
       <div class="header-actions">
@@ -539,14 +611,14 @@ details.faq-item p { margin: 10px 0 0; color: var(--text-soft); font-size: 0.94r
       </div>
     </div>
     <nav id="mobile-drawer" class="mobile-drawer" aria-label="Mobile Navigation">
-      <a href="/" class="">Home</a>
-<a href="/all-tools/" class="">All Tools</a>
-<a href="/pc-hardware/" class="">PC & Hardware</a>
-<a href="/storage-tools/" class="">Storage Tools</a>
-<a href="/gaming-setup/" class="">Gaming Setup</a>
-<a href="/about/" class="active">About</a>
-      <a href="/gaming-utilities/">Gaming Utilities</a>
-      <a href="/contact/">Contact</a>
+      <a href="index.html" class="active">Home</a>
+<a href="all-tools.html" class="">All Tools</a>
+<a href="pc-hardware.html" class="">PC & Hardware</a>
+<a href="storage-tools.html" class="">Storage Tools</a>
+<a href="gaming-setup.html" class="">Gaming Setup</a>
+<a href="about.html" class="">About</a>
+      <a href="gaming-utilities.html">Gaming Utilities</a>
+      <a href="contact.html">Contact</a>
     </nav>
   </header>
 
@@ -564,33 +636,176 @@ details.faq-item p { margin: 10px 0 0; color: var(--text-soft); font-size: 0.94r
 
   <main id="main-content">
     
-<nav class="breadcrumbs" aria-label="Breadcrumb">
-  <div class="container">
-    <ol><li><a href="/">Home</a></li><li aria-current="page">About GTA6PlayForge</li></ol>
-  </div>
-</nav>
-<section class="page-hero">
-  <div class="container">
-    <h1>About GTA6PlayForge</h1>
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="hero-badge">15 Free Browser-Based Gaming Utilities</span>
+      <h1>Smart Gaming Tools for Your Next Gaming Adventure</h1>
+      <p>Plan your GTA 6 gaming setup budget, calculate PC &amp; console electricity costs, size 4K gameplay recordings, free up SSD space, and test controller stick drift—instantly in your browser.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="all-tools.html">Explore All 15 Tools</a>
+        <a class="btn btn-secondary" href="#featured-tools">Try Top 5 Calculators</a>
+      </div>
+      <div class="hero-stats">
+        <span><strong>100%</strong> Client-Side</span>
+        <span><strong>Zero</strong> Sign-Up</span>
+        <span><strong>USD / GBP / EUR / INR</strong> Ready</span>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <picture>
+        <source srcset="hero-gaming.webp" type="image/webp">
+        <img src="hero-gaming.jpg" alt="Modern dark gaming desk setup with ultrawide monitor, neon palm sunset wallpaper, wireless controller, and orange-red-green ambient lighting" width="960" height="540" fetchpriority="high">
+      </picture>
+    </div>
   </div>
 </section>
-<section class="container" style="padding-bottom:44px;">
-  
-            <article class="article-card">
-              <h2>Our Mission</h2>
-              <p><strong>GTA6PlayForge</strong> (<em>Your Ultimate Gaming Utility Playground</em>) is an independent, fan-made web platform offering 15 free browser-based calculators, hardware checkers, and setup planners for modern console and PC gamers.</p>
-              <h2>What We Offer</h2>
-              <p>Our tools cover four practical areas: <strong>PC &amp; Hardware</strong> (power cost, display resolution, HDR visual patterns, controller deadzone testing), <strong>Storage Tools</strong> (update budgets, recording file sizes, cleanup optimization), <strong>Gaming Setup</strong> (setup budgeting in USD and INR, TV viewing distance, desk layout, headset setup), and <strong>Gaming Utilities</strong> (internet data caps, controller battery life, session break timers, and video upload times).</p>
-              <h2>Privacy-First Architecture</h2>
-              <p>Every tool runs locally in your web browser using HTML5, CSS3, and Vanilla JavaScript. We do not require accounts, logins, or database storage—your preferences stay in your own browser's LocalStorage.</p>
-              <h2>Independent Project Notice</h2>
-              <p>GTA6PlayForge is an independent community utility project and is not affiliated with, sponsored by, or endorsed by Rockstar Games or Take-Two Interactive.</p>
-              <h2>Contact Information</h2>
-              <p>Site Operator: <strong>[Owner / Publisher Name Placeholder]</strong><br>
-              Email: <strong>[contact@gta6playforge.online — Replace with verified inbox]</strong><br>
-              You can also reach us via our <a href="/contact/">Contact page</a>.</p>
-            </article>
-            
+
+<div class="container">
+  <div class="ad-slot" aria-label="Reserved advertisement space">
+  <span class="ad-slot-label">Advertisement</span>
+</div>
+</div>
+
+<section id="featured-tools" class="section">
+  <div class="container">
+    <div class="section-header">
+      <div>
+        <h2>Top 5 Featured Gaming Calculators &amp; Checkers</h2>
+        <p>Start with our most popular tools for power cost, SSD storage, 4K capture, controller drift, and setup budgeting.</p>
+      </div>
+      <a class="btn btn-primary btn-sm" href="all-tools.html">View All 15 Tools &rarr;</a>
+    </div>
+    <div class="tools-grid">
+      <article class="tool-card">
+  <div class="tool-card-top">
+    <div class="tool-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
+    <span class="cat-badge">PC &amp; Hardware</span>
+  </div>
+  <h3>Electricity Cost Calculator</h3>
+  <p>Estimate daily, monthly, and yearly power costs for your gaming PC or console.</p>
+  <a class="btn btn-outline btn-sm" href="gta-6-electricity-cost-calculator.html">Open Tool</a>
+</article><article class="tool-card">
+  <div class="tool-card-top">
+    <div class="tool-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="12" x2="2" y2="12"/><path d="M5.45 5.11L2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/><line x1="6" y1="16" x2="6.01" y2="16"/><line x1="10" y1="16" x2="10.01" y2="16"/></svg></div>
+    <span class="cat-badge">Storage Tools</span>
+  </div>
+  <h3>Update Storage Budget Calculator</h3>
+  <p>Plan SSD free space for future game updates and safety buffers.</p>
+  <a class="btn btn-outline btn-sm" href="gta-6-update-storage-calculator.html">Open Tool</a>
+</article><article class="tool-card">
+  <div class="tool-card-top">
+    <div class="tool-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg></div>
+    <span class="cat-badge">Storage Tools</span>
+  </div>
+  <h3>Gameplay Recording Storage Calculator</h3>
+  <p>Calculate GB needed for 1080p, 1440p, and 4K gameplay capture.</p>
+  <a class="btn btn-outline btn-sm" href="gameplay-recording-storage-calculator.html">Open Tool</a>
+</article><article class="tool-card">
+  <div class="tool-card-top">
+    <div class="tool-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="6" y1="12" x2="10" y2="12"/><line x1="8" y1="10" x2="8" y2="14"/><line x1="15" y1="13" x2="15.01" y2="13"/><line x1="18" y1="11" x2="18.01" y2="11"/><rect x="2" y="6" width="20" height="12" rx="4"/></svg></div>
+    <span class="cat-badge">PC &amp; Hardware</span>
+  </div>
+  <h3>Controller Deadzone Tester</h3>
+  <p>Test analog stick drift, deadzones, triggers, and buttons via Gamepad API.</p>
+  <a class="btn btn-outline btn-sm" href="controller-deadzone-tester.html">Open Tool</a>
+</article><article class="tool-card">
+  <div class="tool-card-top">
+    <div class="tool-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12V7H5a2 2 0 0 1 0-4h14v4"/><path d="M3 5v14a2 2 0 0 0 2 2h16v-5"/><path d="M18 12a2 2 0 0 0 0 4h4v-4Z"/></svg></div>
+    <span class="cat-badge">Gaming Setup</span>
+  </div>
+  <h3>Complete Gaming Setup Cost Estimator</h3>
+  <p>Budget your console or PC, display, peripherals, and games in INR or USD.</p>
+  <a class="btn btn-outline btn-sm" href="gta-6-gaming-setup-cost-calculator.html">Open Tool</a>
+</article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-header">
+      <div>
+        <h2>Browse by Gaming Category</h2>
+        <p>Jump straight to the full suite of 15 utilities organized by hardware, storage, setup, and daily play.</p>
+      </div>
+    </div>
+    <div class="cat-strip">
+      <a class="cat-tile" href="pc-hardware.html">
+        <strong>PC &amp; Hardware (4 Tools)</strong>
+        <span>Gaming PC electricity cost calculator, HDR calibration test, monitor resolution checker &amp; controller deadzone tester.</span>
+      </a>
+      <a class="cat-tile" href="storage-tools.html">
+        <strong>Storage Tools (3 Tools)</strong>
+        <span>Game update storage calculator, 4K recording file size calculator &amp; gaming storage cleanup calculator.</span>
+      </a>
+      <a class="cat-tile" href="gaming-setup.html">
+        <strong>Gaming Setup (4 Tools)</strong>
+        <span>Gaming setup cost calculator, gaming TV viewing distance calculator, desk space planner &amp; headset compatibility checker.</span>
+      </a>
+      <a class="cat-tile" href="gaming-utilities.html">
+        <strong>Gaming Utilities (4 Tools)</strong>
+        <span>Gaming data usage calculator, controller battery life calculator, gaming session planner &amp; video upload time calculator.</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <article class="article-card">
+      <h2>How to Use GTA6PlayForge: Step-by-Step Tool Guidance</h2>
+      <p>Whether you are preparing a living-room console or a high-refresh PC in the US, UK, Canada, or Australia, following these four steps keeps your hardware, storage, and budget dialed in before launch day.</p>
+      <div class="steps-grid">
+        <div class="step-card">
+          <span class="step-num">Step 1 · Budget &amp; Power</span>
+          <h3>Estimate Setup &amp; Running Costs</h3>
+          <p>Use the <a href="gta-6-gaming-setup-cost-calculator.html">gaming setup cost calculator</a> to map your GTA 6 gaming setup budget, then check your monthly utility impact with the <a href="gta-6-electricity-cost-calculator.html">gaming electricity cost calculator</a>.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">Step 2 · SSD &amp; Capture Space</span>
+          <h3>Plan Updates &amp; 4K Recordings</h3>
+          <p>Run the <a href="gta-6-update-storage-calculator.html">game update storage calculator</a> (your GTA 6 storage space planner) and <a href="gaming-storage-cleanup-calculator.html">gaming storage cleanup calculator</a> to free up SSD space for games.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">Step 3 · Display &amp; Controller</span>
+          <h3>Tune Visuals &amp; Check Drift</h3>
+          <p>Verify sharpness with the <a href="gta-6-resolution-compatibility-checker.html">monitor resolution checker</a>, <a href="gaming-hdr-calibration-assistant.html">HDR calibration test</a>, <a href="gaming-tv-viewing-distance-calculator.html">gaming TV viewing distance calculator</a>, and <a href="controller-deadzone-tester.html">gamepad stick drift tester</a>.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">Step 4 · Creators &amp; Sessions</span>
+          <h3>Manage Bitrate, Data &amp; Breaks</h3>
+          <p>Size clips with our <a href="gameplay-recording-storage-calculator.html">4K recording file size calculator</a> and <a href="gameplay-video-upload-calculator.html">video upload time calculator</a>, track ISP caps, and schedule breaks.</p>
+        </div>
+      </div>
+
+      <h2>Complete Guide to All 15 Gaming Utilities</h2>
+      <p>Every utility on GTA6PlayForge runs locally with transparent formulas—no guesswork, no accounts, and no unverified specs:</p>
+      <ul>
+        <li><strong>Power &amp; Budget Planning:</strong> Calculate daily, monthly, and yearly kWh bills with our <a href="gta-6-electricity-cost-calculator.html">gaming PC electricity cost calculator</a>, and compare console vs. PC tiers in USD, GBP, EUR, or INR.</li>
+        <li><strong>Storage &amp; Recording Math:</strong> Pair our <a href="gameplay-recording-storage-calculator.html">gameplay recording storage calculator</a> (built for GTA 6 gameplay recording storage) with the <a href="gameplay-video-upload-calculator.html">video file size calculator</a> and bitrate calculator for YouTube creators.</li>
+        <li><strong>Hardware &amp; Desk Ergonomics:</strong> Test analog sticks with the <a href="controller-deadzone-tester.html">GTA 6 controller tester</a>, verify audio with the <a href="gaming-headset-compatibility-checker.html">gaming headset compatibility checker</a>, and lay out your gear in the <a href="gaming-desk-space-planner.html">gaming desk space planner</a>.</li>
+        <li><strong>Daily Play &amp; Connectivity:</strong> Track bandwidth using the <a href="gta-6-monthly-internet-data-calculator.html">gaming data usage calculator</a>, project wireless playtime in the <a href="controller-battery-life-calculator.html">controller battery life calculator</a>, and stay fresh with the <a href="gaming-session-break-planner.html">gaming session planner</a>.</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<div class="container">
+  <div class="ad-slot" aria-label="Reserved advertisement space">
+  <span class="ad-slot-label">Advertisement</span>
+</div>
+</div>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-header">
+      <div><h2>Frequently Asked Questions</h2></div>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item"><summary>How do I use the GTA 6 storage space planner and update calculator?</summary><p>Open the Game Update Storage Calculator, enter your available SSD space in GB, add your expected patch size and safety buffer, and view your remaining headroom instantly.</p></details><details class="faq-item"><summary>How accurate is the gaming PC electricity cost calculator?</summary><p>It uses exact kilowatt-hour math ((Watts ÷ 1,000) × Daily Hours × Rate) in USD, GBP, EUR, or INR. For highest accuracy, include your monitor or TV wattage.</p></details><details class="faq-item"><summary>Does the gamepad stick drift tester work with PS5 and Xbox controllers?</summary><p>Yes. Connect your DualSense, Xbox, or PC controller via USB or Bluetooth, click Start Testing, and move both sticks to inspect deadzone thresholds and resting drift.</p></details><details class="faq-item"><summary>Are all 15 gaming tools free for US, UK, Canada, and Australia users?</summary><p>Yes. Every calculator and checker runs 100% free in your browser with USD, GBP, EUR, and INR support and zero account sign-up.</p></details>
+    </div>
+  </div>
 </section>
 
   </main>
@@ -599,8 +814,19 @@ details.faq-item p { margin: 10px 0 0; color: var(--text-soft); font-size: 0.94r
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
-          <a href="/" aria-label="GTA6PlayForge Home">
-            <img src="../assets/img/logo-footer.svg" alt="GTA6PlayForge Footer Logo" width="230" height="46" loading="lazy">
+          <a href="index.html" aria-label="GTA6PlayForge Home">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 56" width="230" height="46" role="img" aria-label="GTA6PlayForge Footer Logo">
+  <defs>
+    <linearGradient id="pf-g-ftr" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF7A18"/><stop offset="50%" stop-color="#FF3B5C"/><stop offset="100%" stop-color="#22C55E"/>
+    </linearGradient>
+  </defs>
+  <polygon points="24,6 42,16 42,38 24,48 6,38 6,16" fill="#080A0F" stroke="url(#pf-g-ftr)" stroke-width="2.2"/>
+  <path d="M14.5 26.5c0-2.5 2-4.5 4.5-4.5h10c2.5 0 4.5 2 4.5 4.5l1.2 5.2c.4 1.7-.9 3.3-2.6 3.3-1.1 0-2.1-.6-2.6-1.6l-1.1-2h-8.8l-1.1 2c-.5 1-1.5 1.6-2.6 1.6-1.7 0-3-1.6-2.6-3.3l1.2-5.2z" fill="#111622" stroke="#FF7A18" stroke-width="1.4"/>
+  <polygon points="25.5,14 21,25 24.5,25 22.5,34 28,22.5 24.5,22.5" fill="url(#pf-g-ftr)"/>
+  <text x="54" y="29" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="20" font-weight="800" letter-spacing="-0.02em" fill="#F8FAFC">GTA6<tspan fill="#FF7A18">Play</tspan><tspan fill="#22C55E">Forge</tspan></text>
+  <text x="54" y="45" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.05em" fill="#9CA3AF">GAMING UTILITY PLAYGROUND</text>
+</svg>
           </a>
           <p>Free Gaming Calculators, Checkers and Utilities. Built to run locally in your browser with no accounts or external APIs.</p>
         </div>
@@ -608,24 +834,24 @@ details.faq-item p { margin: 10px 0 0; color: var(--text-soft); font-size: 0.94r
         <div class="footer-col">
           <h3>Tool Categories</h3>
           <ul>
-            <li><a href="/pc-hardware/">PC &amp; Hardware</a></li>
-            <li><a href="/storage-tools/">Storage Tools</a></li>
-            <li><a href="/gaming-setup/">Gaming Setup</a></li>
-            <li><a href="/gaming-utilities/">Gaming Utilities</a></li>
-            <li><a href="/all-tools/">All 15 Tools</a></li>
-            <li><a href="/sitemap/">HTML Sitemap</a></li>
+            <li><a href="pc-hardware.html">PC &amp; Hardware</a></li>
+            <li><a href="storage-tools.html">Storage Tools</a></li>
+            <li><a href="gaming-setup.html">Gaming Setup</a></li>
+            <li><a href="gaming-utilities.html">Gaming Utilities</a></li>
+            <li><a href="all-tools.html">All 15 Tools</a></li>
+            <li><a href="sitemap.html">HTML Sitemap</a></li>
           </ul>
         </div>
 
         <div class="footer-col">
           <h3>Legal &amp; Info</h3>
           <ul>
-            <li><a href="/about/">About</a></li>
-            <li><a href="/contact/">Contact</a></li>
-            <li><a href="/privacy-policy/">Privacy Policy</a></li>
-            <li><a href="/terms-and-conditions/">Terms and Conditions</a></li>
-            <li><a href="/disclaimer/">Disclaimer</a></li>
-            <li><a href="/cookie-policy/">Cookie Policy</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="terms-and-conditions.html">Terms and Conditions</a></li>
+            <li><a href="disclaimer.html">Disclaimer</a></li>
+            <li><a href="cookie-policy.html">Cookie Policy</a></li>
           </ul>
         </div>
       </div>
@@ -638,14 +864,183 @@ details.faq-item p { margin: 10px 0 0; color: var(--text-soft); font-size: 0.94r
   </footer>
 
   <div id="cookie-banner" class="cookie-banner" role="region" aria-label="Cookie preferences">
-    <p>GTA6PlayForge uses browser LocalStorage to save your calculator preferences and may use cookies for essential functions or future advertising. See our <a href="/cookie-policy/">Cookie Policy</a>.</p>
+    <p>GTA6PlayForge uses browser LocalStorage to save your calculator preferences and may use cookies for essential functions or future advertising. See our <a href="cookie-policy.html">Cookie Policy</a>.</p>
     <div class="cookie-actions">
       <button id="cookie-essential" class="btn btn-secondary btn-sm" type="button">Essential Only</button>
       <button id="cookie-accept" class="btn btn-primary btn-sm" type="button">Accept All</button>
     </div>
   </div>
 
-  <script src="../assets/js/app.js" defer></script>
+  <script>
+/* GTA6PlayForge.online — Core App & Utilities */
+(function () {
+  'use strict';
 
+  const TOOLS_INDEX = [
+    { name: 'Electricity Cost Calculator', url: 'gta-6-electricity-cost-calculator.html', cat: 'PC & Hardware', desc: 'Estimate daily, monthly, and yearly power costs for your gaming PC or console.' },
+    { name: 'Update Storage Budget Calculator', url: 'gta-6-update-storage-calculator.html', cat: 'Storage Tools', desc: 'Plan SSD free space for future game updates and safety buffers.' },
+    { name: 'Gameplay Recording Storage Calculator', url: 'gameplay-recording-storage-calculator.html', cat: 'Storage Tools', desc: 'Calculate GB needed for 1080p, 1440p, and 4K gameplay capture.' },
+    { name: 'Complete Gaming Setup Cost Estimator', url: 'gta-6-gaming-setup-cost-calculator.html', cat: 'Gaming Setup', desc: 'Budget your console or PC, display, peripherals, and games in INR or USD.' },
+    { name: 'TV Viewing Distance Calculator', url: 'gaming-tv-viewing-distance-calculator.html', cat: 'Gaming Setup', desc: 'Find the optimal seating distance for 1080p, 1440p, and 4K gaming TVs.' },
+    { name: 'HDR Calibration Assistant', url: 'gaming-hdr-calibration-assistant.html', cat: 'PC & Hardware', desc: 'Browser-based black level, contrast, gradient, and color test patterns.' },
+    { name: 'Resolution Compatibility Checker', url: 'gta-6-resolution-compatibility-checker.html', cat: 'PC & Hardware', desc: 'Calculate aspect ratio, PPI, megapixels, and bandwidth requirements.' },
+    { name: 'Controller Deadzone Tester', url: 'controller-deadzone-tester.html', cat: 'PC & Hardware', desc: 'Test analog stick drift, deadzones, triggers, and buttons via Gamepad API.' },
+    { name: 'Headset Setup Checker', url: 'gaming-headset-compatibility-checker.html', cat: 'Gaming Setup', desc: 'Check USB, 3.5mm, and wireless headset setup steps and mic fixes.' },
+    { name: 'Monthly Internet Data Calculator', url: 'gta-6-monthly-internet-data-calculator.html', cat: 'Gaming Utilities', desc: 'Separate online play, downloads, and streaming against your monthly data cap.' },
+    { name: 'Controller Battery Planner', url: 'controller-battery-life-calculator.html', cat: 'Gaming Utilities', desc: 'Estimate remaining wireless controller playtime and charging schedules.' },
+    { name: 'Gaming Desk Space Planner', url: 'gaming-desk-space-planner.html', cat: 'Gaming Setup', desc: 'Visualize monitor, console, keyboard, and speakers on a top-down desk canvas.' },
+    { name: 'Storage Cleanup Priority Checker', url: 'gaming-storage-cleanup-calculator.html', cat: 'Storage Tools', desc: 'Find the best combination of games to uninstall to hit your SSD space goal.' },
+    { name: 'Gaming Session Break Planner', url: 'gaming-session-break-planner.html', cat: 'Gaming Utilities', desc: 'Schedule healthy gaming blocks with live browser-based break reminders.' },
+    { name: 'Video Upload Time & Size Calculator', url: 'gameplay-video-upload-calculator.html', cat: 'Gaming Utilities', desc: 'Estimate gameplay video file sizes and upload times for YouTube creators.' }
+  ];
+
+  window.PF = {
+    tools: TOOLS_INDEX,
+    num(val, fallback = 0) {
+      const n = parseFloat(val);
+      return Number.isFinite(n) ? n : fallback;
+    },
+    clamp(val, min, max) {
+      return Math.min(Math.max(val, min), max);
+    },
+    save(key, data) {
+      try {
+        localStorage.setItem('pf_' + key, JSON.stringify(data));
+      } catch (e) { /* ignore storage quota errors */ }
+    },
+    load(key, fallback = null) {
+      try {
+        const raw = localStorage.getItem('pf_' + key);
+        return raw ? JSON.parse(raw) : fallback;
+      } catch (e) { return fallback; }
+    },
+    clear(key) {
+      try { localStorage.removeItem('pf_' + key); } catch (e) {}
+    },
+    fmtNum(n, decimals = 2) {
+      if (!Number.isFinite(n)) return '0';
+      return n.toLocaleString('en-US', {
+        minimumFractionDigits: decimals,
+        maximumFractionDigits: decimals
+      });
+    },
+    fmtCurrency(n, code = 'USD') {
+      const symbols = { USD: '$', INR: '₹', EUR: '€', GBP: '£' };
+      const sym = symbols[code] || '$';
+      const locale = code === 'INR' ? 'en-IN' : 'en-US';
+      const val = Number.isFinite(n) ? n : 0;
+      return sym + val.toLocaleString(locale, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    },
+    showError(containerId, msg) {
+      const el = document.getElementById(containerId);
+      if (!el) return;
+      if (!msg) {
+        el.innerHTML = '';
+        el.style.display = 'none';
+      } else {
+        el.style.display = 'block';
+        el.innerHTML = `<div class="alert alert-danger" role="alert">${msg}</div>`;
+      }
+    }
+  };
+
+  // Mobile Menu Toggle
+  const menuBtn = document.getElementById('menu-toggle');
+  const drawer = document.getElementById('mobile-drawer');
+  if (menuBtn && drawer) {
+    menuBtn.addEventListener('click', () => {
+      const open = drawer.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', String(open));
+    });
+  }
+
+  // Search Modal
+  const searchOpen = document.getElementById('search-open-btn');
+  const searchModal = document.getElementById('search-modal');
+  const searchInput = document.getElementById('global-search-input');
+  const searchResults = document.getElementById('global-search-results');
+  const searchClose = document.getElementById('search-close-btn');
+
+  function renderSearch(query) {
+    if (!searchResults) return;
+    const q = (query || '').trim().toLowerCase();
+    const matches = q
+      ? TOOLS_INDEX.filter(t =>
+          t.name.toLowerCase().includes(q) ||
+          t.cat.toLowerCase().includes(q) ||
+          t.desc.toLowerCase().includes(q))
+      : TOOLS_INDEX;
+
+    if (!matches.length) {
+      searchResults.innerHTML = '<p style="padding:14px;color:#94A3B8;margin:0;">No matching tools found. Try keywords like storage, controller, TV, or upload.</p>';
+      return;
+    }
+
+    searchResults.innerHTML = matches.map(t => `
+      <a class="search-item" href="${t.url}">
+        <div>
+          <strong>${t.name}</strong>
+          <small>${t.desc}</small>
+        </div>
+        <span class="search-cat">${t.cat}</span>
+      </a>
+    `).join('');
+  }
+
+  function openSearch() {
+    if (!searchModal) return;
+    searchModal.classList.add('open');
+    renderSearch('');
+    if (searchInput) {
+      searchInput.value = '';
+      setTimeout(() => searchInput.focus(), 40);
+    }
+  }
+
+  function closeSearch() {
+    if (searchModal) searchModal.classList.remove('open');
+  }
+
+  if (searchOpen) searchOpen.addEventListener('click', openSearch);
+  if (searchClose) searchClose.addEventListener('click', closeSearch);
+  if (searchModal) {
+    searchModal.addEventListener('click', (e) => {
+      if (e.target === searchModal) closeSearch();
+    });
+  }
+  if (searchInput) {
+    searchInput.addEventListener('input', (e) => renderSearch(e.target.value));
+  }
+  document.addEventListener('keydown', (e) => {
+    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+      e.preventDefault();
+      openSearch();
+    } else if (e.key === 'Escape' && searchModal && searchModal.classList.contains('open')) {
+      closeSearch();
+    }
+  });
+
+  // Cookie Consent Banner
+  const banner = document.getElementById('cookie-banner');
+  const acceptBtn = document.getElementById('cookie-accept');
+  const essentialBtn = document.getElementById('cookie-essential');
+  if (banner && !PF.load('cookie_consent')) {
+    banner.classList.add('show');
+  }
+  if (acceptBtn) {
+    acceptBtn.addEventListener('click', () => {
+      PF.save('cookie_consent', { level: 'all', ts: Date.now() });
+      banner.classList.remove('show');
+    });
+  }
+  if (essentialBtn) {
+    essentialBtn.addEventListener('click', () => {
+      PF.save('cookie_consent', { level: 'essential', ts: Date.now() });
+      banner.classList.remove('show');
+    });
+  }
+})();
+
+  </script>
 </body>
 </html>
