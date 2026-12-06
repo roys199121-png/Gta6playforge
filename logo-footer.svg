@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 56" width="280" height="56" role="img" aria-label="GTA6PlayForge Footer Logo">
+  <defs>
+    <linearGradient id="pf-f-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="55%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#FF4D9D"/>
+    </linearGradient>
+  </defs>
+  <polygon points="24,6 42,16 42,38 24,48 6,38 6,16" fill="#090B12" stroke="url(#pf-f-grad)" stroke-width="2.2"/>
+  <path d="M14.5 26.5c0-2.5 2-4.5 4.5-4.5h10c2.5 0 4.5 2 4.5 4.5l1.2 5.2c.4 1.7-.9 3.3-2.6 3.3-1.1 0-2.1-.6-2.6-1.6l-1.1-2h-8.8l-1.1 2c-.5 1-1.5 1.6-2.6 1.6-1.7 0-3-1.6-2.6-3.3l1.2-5.2z" fill="#111522" stroke="#00E5FF" stroke-width="1.4"/>
+  <polygon points="25.5,14 21,25 24.5,25 22.5,34 28,22.5 24.5,22.5" fill="url(#pf-f-grad)"/>
+  <text x="54" y="29" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="800" letter-spacing="-0.02em" fill="#F8FAFC">
+    GTA6<tspan fill="url(#pf-f-grad)">PlayForge</tspan>
+  </text>
+  <text x="54" y="45" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="500" letter-spacing="0.04em" fill="#94A3B8">
+    GAMING UTILITY PLAYGROUND
+  </text>
+</svg>

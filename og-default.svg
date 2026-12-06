@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="GTA6PlayForge Gaming Utility Playground">
+  <defs>
+    <linearGradient id="og-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090B12"/>
+      <stop offset="50%" stop-color="#111522"/>
+      <stop offset="100%" stop-color="#090B12"/>
+    </linearGradient>
+    <linearGradient id="og-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="50%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#FF4D9D"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#og-bg)"/>
+  <circle cx="980" cy="140" r="240" fill="#00E5FF" opacity="0.06"/>
+  <circle cx="200" cy="520" r="260" fill="#A855F7" opacity="0.07"/>
+  <rect x="64" y="64" width="1072" height="502" rx="24" fill="none" stroke="url(#og-accent)" stroke-width="2" opacity="0.45"/>
+  <polygon points="180,175 240,210 240,280 180,315 120,280 120,210" fill="#111522" stroke="url(#og-accent)" stroke-width="5"/>
+  <path d="M142 243c0-9 7.5-16.5 16.5-16.5h43c9 0 16.5 7.5 16.5 16.5l4.2 19c1.4 6-3.2 11.8-9.5 11.8-4 0-7.6-2.2-9.5-5.8l-4-7.4h-38.4l-4 7.4c-1.9 3.6-5.5 5.8-9.5 5.8-6.3 0-10.9-5.8-9.5-11.8l4.2-19z" fill="#090B12" stroke="#00E5FF" stroke-width="3.5"/>
+  <polygon points="186,196 169,237 183,237 176,271 197,228 183,228" fill="url(#og-accent)"/>
+  <text x="280" y="255" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="60" font-weight="800" fill="#F8FAFC">
+    GTA6<tspan fill="url(#og-accent)">PlayForge</tspan>
+  </text>
+  <text x="280" y="305" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="28" font-weight="600" fill="#94A3B8">
+    Your Ultimate Gaming Utility Playground
+  </text>
+  <text x="120" y="425" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="24" fill="#F8FAFC">
+    15 Free Browser-Based Gaming Calculators, Checkers &amp; Planners
+  </text>
+  <text x="120" y="485" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="20" fill="#00E5FF">
+    https://gta6playforge.online
+  </text>
+</svg>

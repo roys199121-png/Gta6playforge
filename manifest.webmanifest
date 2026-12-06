@@ -1,0 +1,16 @@
+{
+  "name": "GTA6PlayForge",
+  "short_name": "GTA6PlayForge",
+  "description": "Your Ultimate Gaming Utility Playground — 15 free browser-based gaming calculators, checkers, and planners.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#090B12",
+  "theme_color": "#090B12",
+  "icons": [
+    {
+      "src": "/assets/img/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
